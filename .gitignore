@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Edge profile (contains your login data - never upload this)
+edge_profile/
+
+# Debug scripts
+ms_rewards_debug*.py
+
+# Windows shortcut
+*.lnk
